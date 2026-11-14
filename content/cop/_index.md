@@ -33,6 +33,8 @@ References do not count towards the page limit.
 
 Submissions must be formatted in the AAAI submission format. All submissions should be done electronically via CMT.
 
+All submissions must be anonymized. The review process will be double-blind.
+
 Submission Site: [Submit your paper via Microsoft CMT](https://cmt3.research.microsoft.com/AIASE2026).
 
 **Paper submission deadline: November 15, 2026 (11:59 PM PST).**
