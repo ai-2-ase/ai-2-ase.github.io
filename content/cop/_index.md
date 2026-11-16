@@ -37,7 +37,7 @@ All submissions must be anonymized. The review process will be double-blind.
 
 Submission Site: [Submit your paper via Microsoft CMT](https://cmt3.research.microsoft.com/AIASE2026).
 
-**Paper submission deadline: November 15, 2026 (11:59 PM PST).**
+**Paper submission deadline: ~~November 15, 2026~~ November 16, 2026 (11:59 PM PST).**
 
 **Notification: November 30, 2026.**
 

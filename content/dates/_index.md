@@ -14,7 +14,7 @@ header:
   image: ""
 ---
 
-Paper submission deadline: **November 15, 2026 (11:59 PM PST).**
+Paper submission deadline: **~~November 15, 2026~~ November 16, 2026 (11:59 PM PST).**
 
 Notification: **November 30, 2026.**
 
