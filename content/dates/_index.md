@@ -16,7 +16,7 @@ header:
 
 Paper submission deadline: **~~November 15, 2026~~ November 16, 2026 (11:59 PM PST).**
 
-Notification: **November 30, 2026.**
+Notification: **~~November 30, 2026~~ December 2, 2026.**
 
 Camera-ready deadline: To be announced.
 
