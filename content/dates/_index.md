@@ -18,6 +18,6 @@ Paper submission deadline: **~~November 15, 2026~~ November 16, 2026 (11:59 PM P
 
 Notification: **~~November 30, 2026~~ December 2, 2026.**
 
-Camera-ready deadline: To be announced.
+Camera-ready submission deadline: **January 10, 2027.**
 
 Workshop date: To be announced.
